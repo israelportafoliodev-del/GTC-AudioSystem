@@ -1,0 +1,65 @@
+﻿<Window x:Class="GTC.NETAudioSystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="GTC Audio System"
+        Height="450"
+        Width="700"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="30">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Título -->
+        <TextBlock
+            Text="GTC AUDIO SYSTEM"
+            FontSize="30"
+            FontWeight="Bold"
+            HorizontalAlignment="Center"
+            Margin="0,0,0,30"/>
+
+        <!-- Botones -->
+        <Grid Grid.Row="1">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="30"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button
+                x:Name="BtnUnificar"
+                Grid.Column="0"
+                Content="UNIFICAR AUDIO"
+                FontSize="22"
+                FontWeight="Bold"
+                Height="180"
+                Click="BtnUnificar_Click"/>
+
+            <Button
+                x:Name="BtnIndependiente"
+                Grid.Column="2"
+                Content="AUDIO INDEPENDIENTE"
+                FontSize="22"
+                FontWeight="Bold"
+                Height="180"
+                Click="BtnIndependiente_Click"/>
+
+        </Grid>
+
+        <!-- Estado -->
+        <TextBlock
+            x:Name="TxtEstado"
+            Grid.Row="2"
+            Text="Estado: Esperando..."
+            FontSize="18"
+            HorizontalAlignment="Center"
+            Margin="0,30,0,0"/>
+
+    </Grid>
+
+</Window>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GTC.AudioReceiver/GTC.AudioReceiver.csproj" />
+  <Project Path="GTC.NETAudioSystem/GTC.NETAudioSystem.csproj" />
+</Solution>
