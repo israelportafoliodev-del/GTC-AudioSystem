@@ -2,19 +2,18 @@
 
 ## Project overview
 
-GTC Audio System is a Windows desktop launcher that configures Voicemeeter to send and receive audio. The launcher automates the routing setup. Voicemeeter handles audio mixing and routing.
+GTC Audio System is a Windows desktop prototype for switching between shared and independent audio modes. The design uses Voicemeeter and VBAN to send and receive audio.
 
 ## Technology
 
-- **Windows desktop and .NET 8** — the available build targets the .NET 8 Windows Desktop runtime.
-- **Voicemeeter** — the external application that handles audio routing.
+- **C#, WPF, and .NET 8** — the Windows desktop interface in `GTC.NETAudioSystem`.
+- **ASP.NET Core** — the local receiver API in `GTC.AudioReceiver`.
+- **Voicemeeter and VBAN** — the intended audio routing and transport.
 
 ## Workflow
 
-1. Start the GTC launcher on a Windows machine configured with Voicemeeter.
-2. The launcher applies the settings used to send and receive audio.
-3. Voicemeeter handles the configured audio paths.
+The desktop interface sends an HTTP request to the local receiver when the user selects shared or independent audio. The receiver exposes endpoints for those modes and a status endpoint.
 
-## Repository contents
+## Implementation status
 
-This repository documents the project for portfolio review. The local materials available for review were compiled Windows builds and archives. Source code, executables, and installation archives are outside this repository.
+This repository contains the desktop and API source code. The receiver's Voicemeeter service methods are placeholders. End-to-end audio transmission through Voicemeeter and VBAN requires the routing commands and verification on Windows.
